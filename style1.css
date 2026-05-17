@@ -1,0 +1,67 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+body{
+  background:#000000;
+  color:white;
+}
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 50px;
+  background:black;
+}
+nav ul{
+  display:flex;
+  list-style:none;
+  gap:25px;
+}
+nav a{
+  color:white;
+  text-decoration:none;
+}
+
+.hero{
+  height:90vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.hero h2{
+  font-size:60px;
+  
+  
+}
+
+.hero p{
+  margin-top:20px;
+}
+
+button{
+  padding:12px 30px;
+  margin-top:20px;
+  border:none;
+  cursor:pointer;
+}
+.projects{
+  padding:80px 50px;
+}
+
+.card{
+  background:#1f1f1f;
+  padding:20px;
+  margin-top:20px;
+  border-radius:10px;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+}
